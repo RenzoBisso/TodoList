@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>📝 Mi To-Do List</h1>
+      <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <div class="stats">
+      <p><span id="pendingCount">0</span> pendientes • <span id="doneCount">0</span> completadas</p>
+    </div>
+
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="Escribe una tarea...">
+      <button id="addBtn">Agregar</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <button id="clearBtn" class="clear">🗑️ Borrar todo</button>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
